@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banana Register</title>
+    <style>
+        body {
+            a {
+            color: #f5a623;          
+            text-decoration: none;   
+        }
+            max-width: 350px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #666666; 
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            border: none;                      
+            border-bottom: 1px solid #cccccc;  
+            outline: none;
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+            color: #555555; 
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: rgb(0, 0, 0); font-family: 'Poppins', sans-serif;">Banana</h1>
+    <h1 style="font-size: 20px; color: #333333;">สมัครสมาชิก</h1><br>
+    <form>
+        <label for="fname">ชื่อ</label><br>
+        <input type="text" id="fname" name="fname"><br><br>
+        <label for="lname">นามสกุล</label><br>
+        <input type="text" id="lname" name="lname"><br><br>
+        <label for="number">เบอร์โทรศัพท์</label><br>
+        <input type="text" id="number" name="number"><br><br>
+        <label for="date">วันเดือนปีเกิด</label><br>
+        <input type="text" id="date" name="date"><br><br>
+        <label for="email">อีเมล</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <button type="button" style="color: #555555;">ส่งรหัสยืนยันตัวตน</button><br><br>
+
+        <label for="otp">รหัสยืนยันตัวตน</label><br>
+        <input type="text" id="otp" name="otp" minlength="6" maxlength="6"><br>
+        <small style="color: #888888;">อย่างน้อย 6 หลัก</small><br><br>
+
+        <label for="password">รหัสผ่าน</label><br>
+        <input type="password" id="password" name="password" minlength="8" maxlength="20" required><br>
+        <small style="color: #888888;">รหัสต้องมี อักขระขั้นต่ำ 8 ตัวต้องประกอบด้วยตัวอักษรพิมพ์เล็ก (a-z) อย่างน้อยหนึ่งตัวอักษรพิมพ์ใหญ่ (A-Z) หนึ่งตัวและตัวเลขหนึ่งตัว (0-9)</small><br><br>
+
+        <input type="checkbox" id="policy" name="policy" required>
+        <label for="policy">ฉันได้อ่านและยอมรับ<a href="#">นโยบายความเป็นส่วนตัว</a>และ<a href="#">ข้อกำหนดการใช้</a>ของบริษัท Com7</label><br><br>
+
+        <input type="checkbox" id="promo" name="promo">
+        <label for="promo">ฉันต้องการรับข้อเสนอสุดพิเศษและโปรโมชั่นจาก BNN ดูข้อมูลเพิ่มเติม <a href="#">นโยบายความเป็นส่วนตัว</a></label><br><br>
+
+        <div style="border: 1px solid #ccc; padding: 10px; width: 250px;">
+            <input type="checkbox" id="robot" name="robot" required>
+            <label for="robot">ฉันไม่ใช่โปรแกรมอัตโนมัติ</label>
+        </div><br>
+
+        <button type="submit" style="background-color: #ffcc00; border: none; padding: 10px 40px; cursor: pointer;">
+            สมัครสมาชิก
+        </button>
+    </form>
+</body>
+</html>
